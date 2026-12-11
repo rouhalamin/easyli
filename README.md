@@ -2,8 +2,6 @@
   <img src="./assets/banner.svg" alt="easyli — Modular Linux &amp; Kali Linux Terminal Toolkit" width="100%" />
 </p>
 
-<h1 align="center">easyli</h1>
-
 <p align="center">
   <strong>Modular Open-Source Linux &amp; Kali Linux Terminal Toolkit</strong><br/>
   Built for beginners who want clarity and safety — engineered for administrators who demand speed, native performance, and post-quantum security.
@@ -40,7 +38,7 @@
 - [Complete Feature & Module Matrix](#-complete-feature--module-matrix)
 - [Installation](#-installation)
 - [Auto-Updater & Release Verification](#-auto-updater--release-verification)
-- [Project Structure & AI Context](#-project-structure--ai-context)
+- [Project Structure](#-project-structure)
 - [Support Development (Donate)](#-support-development-donate)
 - [Community & Official Links](#-community--official-links)
 - [License & Copyright](#-license--copyright)
@@ -48,6 +46,10 @@
 ---
 
 ## Overview & Philosophy
+
+<p align="center">
+  <img src="./assets/easyli_demo.gif" alt="easyli live terminal demo in Kali Linux" width="660" />
+</p>
 
 **easyli** (started in **2024** by **Rohulamin Erfani**) unifies Linux networking, system hardening, post-quantum encrypted backups, live hardware/traffic diagnostics, and an integrated multi-provider AI terminal studio behind a crisp, GitHub-Dark ASCII terminal interface.
 
@@ -96,6 +98,9 @@
 
 ## Complete Feature & Module Matrix
 
+<details>
+<summary><strong>Click to view all 25+ modules</strong></summary>
+
 ### Networking & Diagnostics
 
 | Code | Module | Capabilities | Privilege |
@@ -138,6 +143,8 @@
 | **`98`** | **Update Tool** | Dynamically appears when a newer GitHub Release (`vX.Y.Z`) is detected — displays changelog notes and performs an atomic upgrade of `/usr/local/lib/easyli` and `/usr/local/bin/easyli`. |
 | **`??`** | **Help & Manual** | Complete in-app feature reference, author metadata, and support channels. |
 | **`00`** | **Exit** | Cleanly exits and restores terminal screen state (also triggered via `Ctrl+E`; `Ctrl+C` is safely guarded). |
+
+</details>
 
 ---
 
@@ -209,12 +216,10 @@ Removes `/usr/local/bin/easyli`, `/usr/local/lib/easyli/`, and desktop launcher 
 
 ---
 
-## Project Structure & AI Context
+## Project Structure
 
 ```text
 easyli/
-├── AI_CONTEXT.md                   # Complete technical spec, workspace & version sync contract for AI assistants
-├── DEPLOYMENT_AND_RELEASE_GUIDE.md # Maintainer guide for builds, Netlify & GitHub Releases
 ├── Makefile                        # Multi-language build (asm -> rust -> go), install & release packaging
 ├── install.sh                      # Interactive installer & dependency bootstrapper
 ├── asm/sysprobe.s                  # x86_64 GAS AT&T direct-syscall probe
@@ -225,11 +230,8 @@ easyli/
 │   ├── core/                       # GitHub-Dark theme, raw PTY/mouse input, probes & atomic updater
 │   ├── modules/                    # 25+ modular networking, firewall, admin & AI Studio tools
 │   └── tests/test_easyli.py        # Automated unit test suite
-├── assets/                         # Animated README SVG banner, desktop icon & .desktop launcher
-└── website/                        # Official companion website (https://easyli.netlify.app/)
+└── assets/                         # Animated README SVG banner, demo GIF, desktop icon & .desktop launcher
 ```
-
-- **Contributors & AI Assistants:** Read [`AI_CONTEXT.md`](./AI_CONTEXT.md) before modifying any subsystem. It documents the version sync registry, unbuffered PTY input invariants, fragile modules (`[06]`, `[16]`, `[23]`, `[24]`), and the Ubuntu (WSL) maintainer build workspace (`~/easyli-workspace/source/` + `~/easyli-workspace/deploy.py`).
 
 ---
 
