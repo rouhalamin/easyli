@@ -99,7 +99,7 @@
   <circle cx="48" cy="245" r="4.5" fill="#3FB950">
     <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
   </circle>
-  <text x="64" y="250" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="600" fill="#E6EDF3">easyli <tspan fill="#3FB950">v26.1.1</tspan><tspan fill="#8B949E">  ·  Since 2024  ·  Modular Linux &amp; Kali Toolkit</tspan></text>
+  <text x="64" y="250" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="600" fill="#E6EDF3">easyli <tspan fill="#3FB950">v26.12.1</tspan><tspan fill="#8B949E">  ·  Since 2024  ·  Modular Linux &amp; Kali Toolkit</tspan></text>
 
   <text x="936" y="250" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="12.5" fill="#8B949E"><tspan fill="#58A6FF">Rust</tspan> · <tspan fill="#58A6FF">Go</tspan> · <tspan fill="#58A6FF">x86_64 ASM</tspan> · <tspan fill="#3FB950">Python 3</tspan></text>
 </svg>
