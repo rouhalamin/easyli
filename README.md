@@ -237,37 +237,15 @@ easyli/
 
 ## Support Development (Donate)
 
-`easyli` is **100% free and open-source** with zero ads, zero paywalls, and zero tracking.  
-If this toolkit saves you time, helps you learn Linux, or secures your workflow, consider supporting ongoing development, testing infrastructure, and new features with crypto below:
+`easyli` is **100% free and open-source** with zero ads, zero paywalls, and zero tracking.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Tether-USDT%20(TRC20)-26A17B?style=for-the-badge&logo=tether&logoColor=white" alt="Tether USDT TRC20" />
-  <img src="https://img.shields.io/badge/Bitcoin-BTC-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white" alt="Bitcoin BTC" />
-  <img src="https://img.shields.io/badge/Ethereum-ETH%20(ERC20)-627EEA?style=for-the-badge&logo=ethereum&logoColor=white" alt="Ethereum ETH" />
+  <a href="https://donateasyli.netlify.app/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Sponsor%20EasyLi-238636?style=for-the-badge&logo=githubsponsors&logoColor=db61a2&labelColor=161b22" alt="Sponsor EasyLi on donateasyli.netlify.app" />
+  </a>
 </p>
 
-| Asset | Network | Wallet Address |
-| :--- | :--- | :--- |
-| **Tether (`USDT`)** | **TRON (`TRC20`)** | `TDcg8aKadKRZx97Fw5p7BfCGXBBgWFy6Vh` |
-| **Bitcoin (`BTC`)** | **Bitcoin (`Native SegWit`)** | `bc1qgsxsy5wp6twxhuxhvnujd8pza788ra5j4j67gu` |
-| **Ethereum (`ETH`)** | **Ethereum (`ERC20`)** | `0x6E6764da4c477a08318224B992Bb54Cedd4197a0` |
-
-> **Quick 1-Click Copy** — Click the copy icon on the right side of any box below:
-
-**Tether (USDT — TRC20 Network)**
-```text
-TDcg8aKadKRZx97Fw5p7BfCGXBBgWFy6Vh
-```
-
-**Bitcoin (BTC — Bitcoin Network)**
-```text
-bc1qgsxsy5wp6twxhuxhvnujd8pza788ra5j4j67gu
-```
-
-**Ethereum (ETH — ERC20 Network)**
-```text
-0x6E6764da4c477a08318224B992Bb54Cedd4197a0
-```
+Support ongoing development via one-time crypto donations (`USDT TRC20/ERC20/BEP20/Polygon`, `BTC`, `TON`), direct Web3 wallet connects, or monthly recurring sponsorships on [**donateasyli.netlify.app**](https://donateasyli.netlify.app/).
 
 ---
 
