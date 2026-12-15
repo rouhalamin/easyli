@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-Only the latest major release of **easyli** receives active security updates, cryptographic patches, and vulnerability fixes. Users are strongly encouraged to keep their installation updated via the built-in atomic updater (Option `98`) or from [GitHub Releases](https://github.com).
+Only the latest major release of **easyli** receives active security updates, cryptographic patches, and vulnerability fixes. Users are strongly encouraged to keep their installation updated via the built-in atomic updater (Option `98`) or from [GitHub Releases](https://github.com/rouhalamin/easyli/releases).
 
 | Version | Supported          | Notes |
 | ------- | ------------------ | ----- |
@@ -18,7 +18,7 @@ Because **easyli** operates with elevated system privileges (`ROOT` via `SUDO_AS
 - **Privilege Separation (`ROOT` vs. `USER`):** Read-only diagnostics run safely in unprivileged `USER` mode, while destructive or system-level modules require OS-verified `sudo` elevation.
 - **Post-Quantum & Modern Cryptography (`easyli-core`):** Tool startup locks use salted **Argon2id** hashes stored with strict `0600` permissions, GRUB2 protection uses **PBKDF2-HMAC-SHA512**, and full-system backups (`.easyliq`) use hybrid **ML-KEM-1024 + AES-256-GCM / ChaCha20-Poly1305**.
 - **Anti-Lockout & Rollback Safety:** Automatic backups are created before modifying `/etc/hostname`, `/etc/hosts`, `sshd_config`, or GRUB configurations, alongside SSH anti-lockout rules in the stateful firewall.
-- **Supply Chain Integrity:** All official release archives include `SHA256SUMS.txt` digests on GitHub Releases and [easyli.netlify.app](https://netlify.app) for independent verification.
+- **Supply Chain Integrity:** All official release archives include `SHA256SUMS.txt` digests on GitHub Releases and [official website](https://easyli.netlify.app) for independent verification.
 
 ---
 
@@ -33,8 +33,8 @@ Because **easyli** handles root-level operations, firewall rules, and encrypted 
 If you discover a security flaw in the Python TUI orchestrator, Rust cryptographic engine (`easyli-core`), Go scanner/updater (`easyli-net`), or x86_64 Assembly syscall probe (`easyli-sysprobe`), please report it privately through one of the following channels:
 
 1. **GitHub Private Vulnerability Reporting:** Use the **"Report a vulnerability"** button under the **Security** tab of this repository.
-2. **Official Telegram Support Bot:** Message [@EasyLi_Support_bot](https://t.me) and select **`High`** severity for direct escalation to the maintainer.
-3. **Direct Contact:** Reach out to the maintainer (**Rohulamin Erfani**) via [LinkedIn](https://linkedin.com).
+2. **Official Telegram Support Bot:** Message [Telegram Bot](https://t.me/EasyLi_Support_bot) and select **`High`** severity for direct escalation to the maintainer.
+3. **Direct Contact:** Reach out to the maintainer (**Rohulamin Erfani**) via [LinkedIn](https://linkedin.com/in/rouhalamin).
 
 ### What to Include in Your Report
 
